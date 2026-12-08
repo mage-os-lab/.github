@@ -38,19 +38,19 @@ When Lab projects mature and prove their value, they graduate to become part of 
 
 Have an idea for a module or experiment? Here's how to get started:
 
-1. **Join our Discord** at [chat.mage-os.org](http://chat.mage-os.org)
-2. **Post your proposal in the `#tech` channel**: describe what you want to build, why it's useful, and whether you have existing code
+1. **Post your proposal**: start a topic in the [Ideas discussions](https://github.com/orgs/mage-os-lab/discussions/categories/ideas) (searchable, and easy to link from issues and PRs) or share it in the `#tech` channel on [Discord](https://chat.mage-os.org)
+2. **Describe your idea**: what you want to build, why it's useful, and whether you have existing code
 3. **Discuss it with the community**: feel free to join the weekly tech meeting to talk it through
 4. **Get started**: once approved, a repository is created for your project in the Mage-OS Lab organization
 
 ## 🌟 Get Involved
 
 [![Main Organization](https://img.shields.io/badge/Mage--OS-Main%20Organization-orange?style=for-the-badge&logo=github)](https://github.com/mage-os)
-[![Discord Community](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white)](http://chat.mage-os.org)
+[![Discord Community](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://chat.mage-os.org)
 [![Graduated Projects](https://img.shields.io/badge/Graduated-Lab%20Projects-green?style=for-the-badge&logo=github)](https://github.com/orgs/mage-os/repositories?q=topic%3Amage-os-lab)
 
 ### Ways to Contribute:
-- 💡 **Share Ideas**: Propose new experimental features or improvements in the `#tech` channel on Discord
+- 💡 **Share Ideas**: Propose new experimental features or improvements in the [Ideas discussions](https://github.com/orgs/mage-os-lab/discussions/categories/ideas) or the `#tech` channel on Discord
 - 🔧 **Contribute Code**: Help develop and test Lab modules
 - 🐛 **Report Issues**: Help us identify and fix problems
 - 📚 **Improve Documentation**: Make our projects more accessible
@@ -73,7 +73,7 @@ Mage-OS Lab embodies our commitment to:
 
 - 🌐 **Website**: [mage-os.org](https://mage-os.org)
 - 📚 **Documentation**: [devdocs.mage-os.org](https://devdocs.mage-os.org)
-- 💬 **Community Chat**: [chat.mage-os.org](http://chat.mage-os.org)
+- 💬 **Community Chat**: [chat.mage-os.org](https://chat.mage-os.org)
 - 📰 **Blog & Updates**: [mage-os.org/updates](https://mage-os.org/updates)
 
 ---
